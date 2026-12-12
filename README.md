@@ -3,6 +3,8 @@
 Švédská křížovka pro učení anglických slovíček: legendy česky, odpovědi anglicky, úrovně CEFR A1–C2.
 Celé to běží v prohlížeči, bez serveru. Specifikace je v [SPEC.md](SPEC.md).
 
+**Hrát:** https://odraz.github.io/prekrizka/ (nasazuje se automaticky z větve `main` přes GitHub Actions).
+
 ## Spuštění
 
 ```powershell
