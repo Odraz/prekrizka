@@ -1,0 +1,28 @@
+{
+  "name": "prekrizka",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "check:data": "tsx scripts/check-data.ts",
+    "bench": "tsx scripts/bench.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/nspell": "^2.1.6",
+    "dictionary-en-gb": "^3.0.0",
+    "nspell": "^2.1.5",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource/fraunces": "^5.3.1",
+    "@fontsource/libre-franklin": "^5.3.1"
+  }
+}
